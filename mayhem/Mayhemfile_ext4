@@ -1,0 +1,9 @@
+project: savantenvs/xboot
+target: ext4
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_fs_ext4
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ext4/testsuite

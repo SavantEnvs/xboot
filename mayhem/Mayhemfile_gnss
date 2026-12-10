@@ -1,0 +1,9 @@
+project: savantenvs/xboot
+target: gnss
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_gnss
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gnss/testsuite

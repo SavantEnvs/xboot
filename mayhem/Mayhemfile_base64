@@ -1,0 +1,9 @@
+project: savantenvs/xboot
+target: base64
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_base64
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/base64/testsuite

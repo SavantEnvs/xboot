@@ -1,0 +1,1 @@
+echo hello "a b" '$HOME' $HOME ${PATH}x; echo -n "q$A" \; x; nosuch arg
